@@ -1,0 +1,11 @@
+# keep LF line endings in the repo and on checkout, so files match the Linux server
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.eot binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
