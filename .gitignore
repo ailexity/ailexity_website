@@ -1,0 +1,7 @@
+.DS_Store
+*.tgz
+# client-side demo login with a hard-coded password; nginx answers 404 for it on the live site
+admin-dashboard.html
+
+# local before/after copies kept on disk only; git history replaces them
+_before-*/

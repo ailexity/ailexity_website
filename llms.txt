@@ -1,0 +1,40 @@
+# Ailexity
+
+> Ailexity (Ailexity Technology Pvt. Ltd.) is an AI company based in Pune, Maharashtra, India, founded in July 2025. It researches AI for India (Indian languages, grounded answers with sources, private and on-device models, AI agents), builds its own AI products (Stovyo, India's own grounded, fine-tuned AI, in development; Ailexity Retail with the RET.ai assistant; AILexityTedo with Ask Tedo; and Ailexity Menu), and delivers AI-powered solutions for businesses: AI assistants and automation, custom and fine-tuned AI, POS, CRM, ERP, apps, websites and cloud.
+
+Key facts:
+
+- Legal name: Ailexity Technology Pvt. Ltd.
+- Founded: July 2025 by Aditya Suryawanshi, Aditya Pawade and Aalok Nikam
+- Based in: Pune, Maharashtra, India (Joyville Hadapsar, Shewalewadi, Pune 412307); registered office in Latur, Maharashtra
+- Contact: info@ailexity.com · +91 92705 87627 · +91 85549 56773
+- Tagline: In The World Of AI, Be A Human.
+
+## Products
+
+- [Stovyo](https://stovyo.com/): India's own grounded, fine-tuned AI, announced as "Project Iceberg" and in development: Stovyo Chat (AI chat in English, Hindi and Hinglish), PocketRobo (an AI agent that does tasks on your device) and Stovyo Shield (24/7 AI website protection). Guides: [What is a fine-tuned AI?](https://stovyo.com/fine-tuned-ai) · [What is grounded AI?](https://stovyo.com/grounded-ai)
+- [AILexityTedo](https://ailexitytedo.com/): the platform for tech people ("Where tech minds meet. Let your work speak."): builders share what they build, talk tech and startups, and get hired for their skills, not just their résumé, and tech companies hire them. Live since 4 October 2026 on the web and on [Google Play](https://play.google.com/store/apps/details?id=com.ailexitytedo.app)
+- [Ailexity Retail](https://www.ailexity.in/retail): a live billing, inventory and point-of-sale app for retail and food businesses, with RET.ai, an assistant that answers from the store's own bills
+- [Ailexity Menu](https://www.ailexity.in/menu): a live digital QR menu for restaurants and cafés in India. Guests scan a table code to see dishes with photos and prices; owners update prices and mark items sold out.
+
+## Solutions
+
+- AI and research: AI assistants and agents, workflow automation, private and on-device AI, custom and fine-tuned AI, AI research and prototyping, AI readiness and operations
+- Business software: POS and inventory, custom CRM, ERP and enterprise software, mobile and web apps, custom software
+- Websites and brand: website building, brand and UI/UX, search and AI visibility
+- Cloud, security and support: cloud services, security, support and maintenance
+- Pricing: Ailexity Menu costs ₹2,500 for setup plus ₹600 a year, or ₹6,000 once per location (Lifetime). Custom work gets a scope document and a fixed quote after a free discovery call.
+
+## Pages
+
+- [Home](https://ailexity.com/)
+- [About Ailexity](https://ailexity.com/about.html)
+- [Solutions and pricing](https://ailexity.com/website-pricing.html)
+- [Insights (blog)](https://ailexity.com/blogs.html)
+- [Press & News](https://ailexity.com/press.html): press releases, milestones and the media kit
+- [Book a demo](https://ailexity.com/book-demo.html)
+
+## Optional
+
+- [Ailexity on LinkedIn](https://www.linkedin.com/company/ailexity/)
+- [Ailexity on Instagram](https://www.instagram.com/ailexity.info/)

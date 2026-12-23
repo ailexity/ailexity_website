@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Book a free, no-obligation demo with Ailexity, an AI company in Pune. See AI assistants, automation, POS, CRM, websites or custom software for your business.">
+    <meta name="keywords" content="Ailexity, book demo, consultation, schedule meeting, free demo">
+    <meta name="author" content="Ailexity">
+    <title>Book a Free Demo — AI, Software &amp; POS | Ailexity</title>
+    <link rel="canonical" href="https://ailexity.com/book-demo.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ailexity">
+    <meta property="og:title" content="Book a Free Demo — AI, Software &amp; POS | Ailexity">
+    <meta property="og:description" content="Book a free, no-obligation demo with Ailexity, an AI company in Pune. See AI assistants, automation, POS, CRM, websites or custom software for your business.">
+    <meta property="og:url" content="https://ailexity.com/book-demo.html">
+    <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/ailexity.css">
+    <link rel="stylesheet" href="assets/css/ailexity-theme.css">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <style>
+        .expect-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1.25rem 0;
+            border-bottom: 1px solid var(--border);
+        }
+        .expect-item:last-child { border-bottom: none; }
+        .expect-icon {
+            width: 40px; height: 40px;
+            background: var(--accent-light);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            font-size: 1.1rem;
+            flex-shrink: 0;
+        }
+        .demo-form-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 2.5rem;
+        }
+        .demo-form-card .form-control {
+            border-radius: var(--radius-sm);
+            border-color: var(--border);
+            font-size: 0.88rem;
+            padding: 10px 14px;
+            transition: var(--transition);
+        }
+        .demo-form-card .form-control:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(255,110,66,0.1);
+        }
+        .demo-form-card label {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+            padding: 1.25rem 0;
+        }
+        .faq-item:first-child { padding-top: 0; }
+        .faq-q {
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 6px;
+        }
+        .faq-a {
+            font-size: 0.87rem;
+            color: var(--text-secondary);
+            line-height: 1.75;
+            margin: 0;
+        }
+        .info-badge {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--off-white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+            padding: 0.9rem 1.25rem;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+        .info-badge i { color: var(--accent); font-size: 1.1rem; }
+
+        /* ===== FORM SUCCESS / ERROR STATES ===== */
+        .form-success-state {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 2.5rem 1rem;
+            min-height: 420px;
+            justify-content: center;
+        }
+        .success-ring {
+            width: 76px; height: 76px;
+            border-radius: 50%;
+            background: rgba(255,110,66,0.08);
+            border: 2px solid rgba(255,110,66,0.18);
+            display: flex; align-items: center; justify-content: center;
+            margin: 0 auto 1.75rem;
+            animation: successPop 0.45s cubic-bezier(0.34,1.56,0.64,1) both;
+        }
+        @keyframes successPop {
+            from { transform: scale(0.5); opacity: 0; }
+            to   { transform: scale(1);   opacity: 1; }
+        }
+        .success-ring i { font-size: 2rem; color: var(--accent); }
+        .success-heading {
+            font-size: 1.45rem; font-weight: 800;
+            letter-spacing: -0.02em; color: var(--dark);
+            margin-bottom: 0.6rem;
+        }
+        .success-sub {
+            font-size: 0.88rem; color: var(--text-secondary);
+            line-height: 1.75; max-width: 360px;
+            margin: 0 auto 1.75rem;
+        }
+        .success-detail {
+            display: flex; align-items: center; gap: 9px;
+            font-size: 0.8rem; color: var(--text-secondary);
+            background: var(--off-white); border: 1px solid var(--border);
+            border-radius: var(--radius-sm); padding: 0.65rem 1rem;
+            margin-bottom: 0.5rem; width: 100%; max-width: 360px;
+        }
+        .success-detail i { color: var(--accent); flex-shrink: 0; }
+        .success-actions { margin-top: 1.75rem; display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; }
+        .form-inline-error {
+            display: none;
+            align-items: center; gap: 10px;
+            background: rgba(239,68,68,0.06);
+            border: 1px solid rgba(239,68,68,0.18);
+            border-radius: var(--radius-sm);
+            padding: 0.85rem 1rem; font-size: 0.83rem;
+            color: #dc2626; margin-bottom: 1.25rem;
+        }
+        .btn-spinner {
+            display: inline-block; width: 13px; height: 13px;
+            border: 2px solid rgba(255,255,255,0.35);
+            border-top-color: #fff; border-radius: 50%;
+            animation: btnSpin 0.65s linear infinite;
+            vertical-align: middle; margin-right: 5px;
+        }
+        @keyframes btnSpin { to { transform: rotate(360deg); } }
+
+        .demo-sect { padding: 5rem 0; }
+        .demo-sect-alt { padding: 4rem 0; }
+        @media (max-width: 991px) {
+            .demo-sect { padding: 4rem 0; }
+            .demo-sect-alt { padding: 3rem 0; }
+        }
+        @media (max-width: 767px) {
+            .demo-sect { padding: 3rem 0; }
+            .demo-sect-alt { padding: 2.25rem 0; }
+            .demo-form-card { padding: 1.5rem; }
+            .expect-item { padding: 1rem 0; gap: 1rem; }
+            .faq-item { padding: 1rem 0; }
+        }
+        @media (max-width: 575px) {
+            .demo-sect { padding: 2.25rem 0; }
+            .demo-sect-alt { padding: 1.75rem 0; }
+            .demo-form-card { padding: 1.25rem 1rem; }
+            .success-heading { font-size: 1.2rem; }
+        }
+    </style>
+<style>
+/* Get AILexityTedo on Google Play — teaser ticket + footer (2026-10-04) */
+.play-btn{display:inline-flex;align-items:center;gap:11px;padding:9px 18px 9px 13px;border-radius:12px;background:#000;border:1px solid rgba(255,255,255,.24);color:#fff !important;text-decoration:none !important;line-height:1;transition:transform .2s,border-color .2s,box-shadow .2s}
+.play-btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.5);box-shadow:0 12px 28px -12px rgba(255,110,66,.55)}
+.play-btn svg{flex-shrink:0}
+.play-btn small{display:block;font:500 9.5px/1 'Poppins',sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.8;color:#fff}
+.play-btn b{display:block;font:600 17px/1.1 'Poppins',sans-serif;letter-spacing:-.01em;margin-top:3px;color:#fff}
+.sf-play-wrap{margin-top:18px}
+#tedo-teaser .tt-play{margin-top:14px;align-self:flex-start}
+</style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta property="og:image" content="https://ailexity.com/assets/imgs/og-ailexity.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Book a Free Demo — AI, Software &amp; POS | Ailexity">
+    <meta property="og:locale" content="en_IN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Book a Free Demo — AI, Software &amp; POS | Ailexity">
+    <meta name="twitter:description" content="Book a free, no-obligation demo with Ailexity, an AI company in Pune. See AI assistants, automation, POS, CRM, websites or custom software for your business.">
+    <meta name="twitter:image" content="https://ailexity.com/assets/imgs/og-ailexity.jpg">
+    <script type="application/ld+json" data-seo="2026-11-04">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ailexity.com/"}, {"@type": "ListItem", "position": 2, "name": "Book a Demo", "item": "https://ailexity.com/book-demo.html"}]}, {"@type": "ContactPage", "name": "Book a demo with Ailexity", "url": "https://ailexity.com/book-demo.html", "about": {"@id": "https://ailexity.com/#organization"}}]}</script>
+<style id="ax-products">/* Stovyo + "Our products" footer column (2026-11-28) */
+.nav-dd-icon.sky{background:rgba(14,116,144,.1);color:#0e7490}
+@media (min-width:992px){.sf-grid{grid-template-columns:1.7fr 1.15fr .9fr 1fr 1.4fr;gap:1.5rem 2rem}}
+@media (max-width:575px){.sf-grid>div.sf-products{grid-column:span 2}}
+</style>
+<link rel="stylesheet" href="assets/css/ailexity-enterprise.css">
+</head>
+<body id="home">
+
+<!-- ===== MOBILE NAV OVERLAY ===== -->
+<div id="mobileNavOverlay" class="mob-nav-overlay" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+    <div class="mob-nav-header">
+        <a href="index.html"><img src="assets/imgs/ailexity logo.png" alt="Ailexity" class="mob-nav-logo"></a>
+        <button class="mob-nav-close" id="mobileNavClose" type="button" aria-label="Close menu">
+            <span class="mob-nav-close-bar"></span>
+            <span class="mob-nav-close-bar"></span>
+        </button>
+    </div>
+    <nav class="mob-nav-links" aria-label="Main menu">
+        <div class="mnav-group is-open">
+            <button type="button" class="mnav-top" aria-expanded="true" aria-controls="mnavProducts">Products<i class="ti-plus" aria-hidden="true"></i></button>
+            <div class="mnav-sub" id="mnavProducts"><div>
+                <a href="https://stovyo.com/" target="_blank" rel="noopener" class="mnav-prod"><img src="assets/imgs/press/stovyo.png" alt="" width="40" height="40"><span><b>Stovyo</b><small>India’s fine-tuned AI</small></span><em class="is-dev">In development</em></a>
+                <a href="https://www.ailexity.in/retail" class="mnav-prod"><img src="assets/imgs/press/ailexity-retail.png" alt="" width="40" height="40"><span><b>Ailexity Retail</b><small>Billing, stock and RET.ai</small></span><em>Live</em></a>
+                <a href="https://www.ailexity.in/menu" class="mnav-prod"><img src="assets/imgs/press/ailexity-menu.svg" alt="" width="40" height="40"><span><b>Ailexity Menu</b><small>QR menu for restaurants</small></span><em>Live</em></a>
+                <a href="https://ailexitytedo.com/" target="_blank" rel="noopener" class="mnav-prod"><img src="assets/imgs/press/ailexitytedo.png" alt="" width="40" height="40"><span><b>AILexityTedo</b><small>The platform for tech people</small></span><em>Live</em></a>
+            </div></div>
+        </div>
+        <div class="mnav-group">
+            <button type="button" class="mnav-top" aria-expanded="false" aria-controls="mnavServices">Solutions<i class="ti-plus" aria-hidden="true"></i></button>
+            <div class="mnav-sub" id="mnavServices"><div class="mnav-list">
+                <a href="website-pricing.html#ai">AI Assistants &amp; Agents</a>
+                <a href="website-pricing.html#ai">Custom AI &amp; Research</a>
+                <a href="website-pricing.html#software">POS &amp; Inventory</a>
+                <a href="website-pricing.html#software">Custom CRM</a>
+                <a href="website-pricing.html#software">ERP &amp; Enterprise</a>
+                <a href="website-pricing.html#software">Mobile &amp; Web Apps</a>
+                <a href="website-pricing.html#software">Custom Software</a>
+                <a href="website-pricing.html#web">Website Building</a>
+                <a href="website-pricing.html#cloud">Cloud, Security &amp; Support</a>
+                <a href="website-pricing.html#pricing">Pricing</a>
+                <a href="website-pricing.html" class="mnav-all">All solutions</a>
+            </div></div>
+        </div>
+        <a href="about.html" class="mob-nav-link mnav-top">About</a>
+        <a href="blogs.html" class="mob-nav-link mnav-top">Blog</a>
+        <a href="press.html" class="mob-nav-link mnav-top">Press</a>
+    </nav>
+    <div class="mnav-foot">
+        <a href="book-demo.html" class="ax-btn ax-btn--hot">Book a free demo <i class="ti-arrow-right" aria-hidden="true"></i></a>
+        <div class="mnav-direct"><a href="tel:+919270587627"><i class="ti-mobile" aria-hidden="true"></i>Call</a><a href="mailto:info@ailexity.com"><i class="ti-email" aria-hidden="true"></i>Email</a><a href="index.html#contact"><i class="ti-comment-alt" aria-hidden="true"></i>Message</a></div>
+    </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar custom-navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img id="navbar-logo" src="assets/imgs/ailexity logo.png" alt="Ailexity">
+        </a>
+        <div class="nav-m">
+            <a class="nav-m-demo" href="book-demo.html">Book a demo</a>
+            <button class="nav-m-btn" type="button" data-nav-search aria-label="Search"><i class="ti-search" aria-hidden="true"></i></button>
+            <button class="nav-m-btn" type="button" id="mobileNavToggler" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNavOverlay"><span class="nav-burger" aria-hidden="true"><i></i><i></i><i></i></span></button>
+        </div>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav nav-primary ml-auto">
+                <li class="nav-item nav-dropdown">
+                    <a class="nav-link nav-dropdown-toggle" href="website-pricing.html">Solutions <i class="ti-angle-down ddi"></i></a>
+                    <div class="nav-dropdown-menu nav-mega-menu">
+                        <div class="nav-mega-col">
+                            <div class="nav-mega-heading"><i class="ti-bolt"></i> AI-first solutions</div>
+                            <a href="website-pricing.html#ai" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-comments"></i></span><span class="nav-dd-title-sm">AI Assistants &amp; Agents</span></a>
+                            <a href="website-pricing.html#ai" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-light-bulb"></i></span><span class="nav-dd-title-sm">Custom AI &amp; Research</span></a>
+                            <a href="website-pricing.html#software" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-shopping-cart"></i></span><span class="nav-dd-title-sm">POS &amp; Inventory</span></a>
+                            <a href="website-pricing.html#software" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-user"></i></span><span class="nav-dd-title-sm">Custom CRM</span></a>
+                            <a href="website-pricing.html#software" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-server"></i></span><span class="nav-dd-title-sm">ERP &amp; Enterprise</span></a>
+                            <a href="website-pricing.html#software" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-mobile"></i></span><span class="nav-dd-title-sm">Mobile &amp; Web Apps</span></a>
+                            <a href="website-pricing.html#software" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-layers"></i></span><span class="nav-dd-title-sm">Custom Software</span></a>
+                            <a href="website-pricing.html#web" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-layout"></i></span><span class="nav-dd-title-sm">Website Building</span></a>
+                            <a href="website-pricing.html#cloud" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-shield"></i></span><span class="nav-dd-title-sm">Cloud, Security &amp; Support</span></a>
+                            <a href="website-pricing.html#pricing" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-tag"></i></span><span class="nav-dd-title-sm">Pricing</span></a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item nav-dropdown">
+                    <a class="nav-link nav-dropdown-toggle" href="index.html#products">Products <i class="ti-angle-down ddi"></i></a>
+                    <div class="nav-dropdown-menu">
+                        <a href="https://stovyo.com/" target="_blank" rel="noopener" class="nav-dd-item">
+                            <span class="nav-dd-icon sky"><i class="ti-cloud"></i></span>
+                            <span><span class="nav-dd-title">Stovyo</span><span class="nav-dd-desc">India's own fine-tuned AI</span></span>
+                        </a>
+                        <a href="https://www.ailexity.in/retail" class="nav-dd-item">
+                            <span class="nav-dd-icon"><i class="ti-shopping-cart"></i></span>
+                            <span><span class="nav-dd-title">Ailexity Retail</span><span class="nav-dd-desc">Billing &amp; inventory system — live</span></span>
+                        </a>
+                        <a href="https://www.ailexity.in/menu" class="nav-dd-item">
+                            <span class="nav-dd-icon"><i class="ti-menu-alt"></i></span>
+                            <span><span class="nav-dd-title">Ailexity Menu</span><span class="nav-dd-desc">Digital QR menu for restaurants — live</span></span>
+                        </a>
+                        <a href="https://ailexitytedo.com" target="_blank" class="nav-dd-item">
+                            <span class="nav-dd-icon indigo"><i class="ti-share"></i></span>
+                            <span><span class="nav-dd-title">AILexityTedo</span><span class="nav-dd-desc">Network for builders — live now</span></span>
+                        </a>
+                    </div>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="blogs.html">Blog</a></li>
+                <li class="nav-item"><a class="nav-link" href="press.html">Press</a></li>
+            </ul>
+            <ul class="navbar-nav nav-utility">
+                <li class="nav-item"><button class="nav-icon-btn" id="navSearchBtn" type="button" aria-label="Search"><i class="ti-search"></i></button></li>
+                <li class="nav-item"><a class="nav-cta" href="book-demo.html">Book a demo <i class="ti-arrow-right" aria-hidden="true"></i></a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== SEARCH OVERLAY ===== -->
+<div class="nav-search-overlay" id="navSearchOverlay" aria-hidden="true">
+    <div class="nav-search-inner">
+        <div class="nav-search-field">
+            <i class="ti-search"></i>
+            <input type="text" id="navSearchInput" placeholder="Search Ailexity - products, services, pages..." autocomplete="off">
+            <button class="nav-search-close" id="navSearchClose" type="button" aria-label="Close search"><i class="ti-close"></i></button>
+        </div>
+        <div class="nav-search-results">
+            <div class="nav-search-hint">Quick links</div>
+            <a class="nav-search-link" href="https://stovyo.com/" target="_blank" rel="noopener"><i class="ti-cloud"></i> Stovyo - India's Fine-Tuned AI (in development)</a>
+            <a class="nav-search-link" href="https://www.ailexity.in/retail"><i class="ti-shopping-cart"></i> Ailexity Retail - Billing &amp; Inventory System</a>
+            <a class="nav-search-link" href="https://www.ailexity.in/menu"><i class="ti-menu-alt"></i> Ailexity Menu - Digital QR Menu for Restaurants</a>
+            <a class="nav-search-link" href="https://ailexitytedo.com" target="_blank"><i class="ti-share"></i> AILexityTedo - Network for Builders (live)</a>
+            <a class="nav-search-link" href="index.html#service"><i class="ti-settings"></i> Services &amp; Solutions</a>
+            <a class="nav-search-link" href="index.html#industries"><i class="ti-layout-grid2"></i> Industries We Serve</a>
+            <a class="nav-search-link" href="about.html"><i class="ti-user"></i> About Ailexity</a>
+            <a class="nav-search-link" href="blogs.html"><i class="ti-pencil-alt"></i> Insights &amp; Blog</a>
+            <a class="nav-search-link" href="website-pricing.html"><i class="ti-tag"></i> AI Solutions &amp; Pricing</a>
+            <a class="nav-search-link" href="index.html#research"><i class="ti-light-bulb"></i> Research &amp; Innovation</a>
+            <a class="nav-search-link" href="book-demo.html"><i class="ti-calendar"></i> Book a Demo</a>
+            <a class="nav-search-link" href="index.html#contact"><i class="ti-email"></i> Contact Us</a>
+            <div class="nav-search-empty" style="display:none;">No matches - try a different term.</div>
+        </div>
+    </div>
+</div>
+<!-- ===== PAGE HERO ===== -->
+<section class="page-hero">
+    <div class="page-hero-bg">
+        <div class="dots-grid"></div>
+        <div class="ph-orb ph-orb-1"></div>
+        <div class="ph-orb ph-orb-2"></div>
+    </div>
+    <div class="container page-hero-content">
+        <div class="page-hero-breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep">/</span>
+            <span>Book a Demo</span>
+        </div>
+        <span class="page-hero-tag">Free Consultation</span>
+        <h1 class="page-hero-title">Schedule Your<br>Free Demo</h1>
+        <p class="page-hero-sub">See where AI fits in your business, and what it would take to build. 30–45 minutes, zero obligation, completely free.</p>
+    </div>
+</section>
+
+<!-- ===== BOOKING SECTION ===== -->
+<section class="demo-sect" style="background:var(--off-white);">
+    <div class="container">
+        <div class="row">
+            <!-- Left: What to expect -->
+            <div class="col-lg-4 mb-5 mb-lg-0 reveal">
+                <span class="sec-tag">What to Expect</span>
+                <h3 class="sec-heading" style="font-size:1.75rem;">A conversation that matters</h3>
+                <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:1.75rem;line-height:1.8;">Our experts will understand your unique business challenges and give you tailored advice — no sales pressure, just value.</p>
+
+                <div>
+                    <div class="expect-item">
+                        <div class="expect-icon"><i class="ti-user"></i></div>
+                        <div>
+                            <div style="font-weight:700;font-size:0.92rem;margin-bottom:3px;">Personalised Consultation</div>
+                            <p style="font-size:0.84rem;color:var(--text-secondary);margin:0;line-height:1.65;">We understand your unique business challenges and goals.</p>
+                        </div>
+                    </div>
+                    <div class="expect-item">
+                        <div class="expect-icon"><i class="ti-desktop"></i></div>
+                        <div>
+                            <div style="font-weight:700;font-size:0.92rem;margin-bottom:3px;">Live Demonstration</div>
+                            <p style="font-size:0.84rem;color:var(--text-secondary);margin:0;line-height:1.65;">See RET.ai, our products and past work in action, tailored to your needs.</p>
+                        </div>
+                    </div>
+                    <div class="expect-item">
+                        <div class="expect-icon"><i class="ti-light-bulb"></i></div>
+                        <div>
+                            <div style="font-weight:700;font-size:0.92rem;margin-bottom:3px;">Custom Recommendations</div>
+                            <p style="font-size:0.84rem;color:var(--text-secondary);margin:0;line-height:1.65;">Where AI can save you time, and the right stack for the rest.</p>
+                        </div>
+                    </div>
+                    <div class="expect-item">
+                        <div class="expect-icon"><i class="ti-file"></i></div>
+                        <div>
+                            <div style="font-weight:700;font-size:0.92rem;margin-bottom:3px;">Project Roadmap</div>
+                            <p style="font-size:0.84rem;color:var(--text-secondary);margin:0;line-height:1.65;">Preliminary timeline and cost estimate for your project.</p>
+                        </div>
+                    </div>
+                    <div class="expect-item">
+                        <div class="expect-icon"><i class="ti-headphone-alt"></i></div>
+                        <div>
+                            <div style="font-weight:700;font-size:0.92rem;margin-bottom:3px;">Q&amp;A Session</div>
+                            <p style="font-size:0.84rem;color:var(--text-secondary);margin:0;line-height:1.65;">Immediate answers from our team to all your questions.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4 d-flex flex-column gap-2">
+                    <div class="info-badge"><i class="ti-time"></i> Duration: 30–45 minutes</div>
+                    <div class="info-badge"><i class="ti-money"></i> Cost: Completely free</div>
+                </div>
+            </div>
+
+            <!-- Right: Form -->
+            <div class="col-lg-7 offset-lg-1 reveal reveal-d2">
+                <div class="demo-form-card">
+                    <!-- ===== SUCCESS STATE ===== -->
+                    <div class="form-success-state" id="demoSuccess">
+                        <div class="success-ring"><i class="ti-check"></i></div>
+                        <div class="success-heading">Booking Request Received!</div>
+                        <p class="success-sub">Thanks, <strong id="successName">there</strong> — we've got your details and will confirm your demo slot within 24 hours.</p>
+                        <div class="success-detail"><i class="ti-time"></i> Confirmation expected within 24 hours</div>
+                        <div class="success-detail"><i class="ti-email"></i> Check your inbox for a confirmation email</div>
+                        <div class="success-detail"><i class="ti-headphone-alt"></i> Urgent? Call +91 9270587627</div>
+                        <div class="success-actions">
+                            <a href="index.html" class="btn-dark-pill">Back to Home <i class="ti-home"></i></a>
+                            <a href="website-pricing.html" class="btn-ghost-pill">Explore Services <i class="ti-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- ===== FORM ===== -->
+                    <div id="demoFormWrap">
+                    <h4 style="font-size:1.3rem;font-weight:700;letter-spacing:-0.01em;margin-bottom:1.75rem;">Schedule Your Demo</h4>
+                    <div class="form-inline-error" id="demoError"><i class="ti-alert"></i> Something went wrong — please try again or email us at info@ailexity.com</div>
+                    <form action="https://api.web3forms.com/submit" method="POST" id="demoForm">
+                        <input type="hidden" name="access_key" value="261ec8bf-07dc-4292-802b-68f5535e9bf8">
+                        <input type="hidden" name="subject" value="New Demo Booking Request">
+                        <input type="hidden" name="from_name" value="Ailexity Demo Booking">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label>Full Name <span style="color:var(--accent)">*</span></label>
+                                <input type="text" class="form-control" name="name" placeholder="John Doe" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label>Email Address <span style="color:var(--accent)">*</span></label>
+                                <input type="email" class="form-control" name="email" placeholder="john@company.com" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label>Phone Number <span style="color:var(--accent)">*</span></label>
+                                <input type="tel" class="form-control" name="phone" placeholder="+91 9876543210" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label>Company Name</label>
+                                <input type="text" class="form-control" name="company" placeholder="Your Company">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label>Preferred Date <span style="color:var(--accent)">*</span></label>
+                                <input type="date" class="form-control" id="demoDate" name="preferred_date" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label>Preferred Time <span style="color:var(--accent)">*</span></label>
+                                <select class="form-control" name="preferred_time" required>
+                                    <option value="">Select a time slot</option>
+                                    <option>09:00 AM – 10:00 AM</option>
+                                    <option>10:00 AM – 11:00 AM</option>
+                                    <option>11:00 AM – 12:00 PM</option>
+                                    <option>12:00 PM – 01:00 PM</option>
+                                    <option>02:00 PM – 03:00 PM</option>
+                                    <option>03:00 PM – 04:00 PM</option>
+                                    <option>04:00 PM – 05:00 PM</option>
+                                    <option>05:00 PM – 06:00 PM</option>
+                                </select>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label>What do you need? <span style="color:var(--accent)">*</span></label>
+                                <select class="form-control" name="service_interest" required>
+                                    <option value="">Select a solution</option>
+                                    <option>AI assistant or chatbot</option>
+                                    <option>AI automation &amp; agents</option>
+                                    <option>Custom AI or research pilot</option>
+                                    <option>POS &amp; inventory</option>
+                                    <option>CRM or ERP</option>
+                                    <option>Mobile or web app</option>
+                                    <option>Website or online store</option>
+                                    <option>UI/UX Design</option>
+                                    <option>Cloud, security &amp; support</option>
+                                    <option>Ailexity Retail or Ailexity Menu</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label>Industry</label>
+                                <select class="form-control" name="industry">
+                                    <option value="">Select your industry</option>
+                                    <option>Healthcare</option>
+                                    <option>Technology</option>
+                                    <option>E-Commerce</option>
+                                    <option>Education</option>
+                                    <option>Finance</option>
+                                    <option>Hospitality</option>
+                                    <option>Retail</option>
+                                    <option>Manufacturing</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="col-12 mb-3">
+                                <label>Additional Information</label>
+                                <textarea class="form-control" name="message" rows="4" placeholder="Tell us about your project, requirements, or any specific questions..."></textarea>
+                            </div>
+                            <div class="col-12 mb-4">
+                                <div class="form-check">
+                                    <input type="checkbox" class="form-check-input" id="consent" required>
+                                    <label class="form-check-label" for="consent" style="font-size:0.82rem;font-weight:400;color:var(--text-secondary);">
+                                        I agree to receive communication from Ailexity regarding my demo booking and related services. <span style="color:var(--accent)">*</span>
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <button type="submit" class="btn-dark-pill w-100 justify-content-center">Book Demo Now <i class="ti-arrow-right"></i></button>
+                                <p style="font-size:0.78rem;color:var(--text-muted);text-align:center;margin-top:0.75rem;">We'll confirm your booking within 24 hours via email.</p>
+                            </div>
+                        </div>
+                    </form>
+                    </div><!-- /demoFormWrap -->
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ -->
+        <div class="row mt-5">
+            <div class="col-lg-8 offset-lg-2 reveal">
+                <div style="background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:2.5rem;">
+                    <h4 style="font-size:1.2rem;font-weight:700;text-align:center;margin-bottom:2rem;letter-spacing:-0.01em;">Frequently Asked Questions</h4>
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="faq-item">
+                                <div class="faq-q">How long does a demo take?</div>
+                                <p class="faq-a">Our demos typically last 30–45 minutes depending on your questions and requirements.</p>
+                            </div>
+                            <div class="faq-item">
+                                <div class="faq-q">What if I need to reschedule?</div>
+                                <p class="faq-a">No problem! Just contact us and we'll find a new time that works for you.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="faq-item">
+                                <div class="faq-q">Is the demo really free?</div>
+                                <p class="faq-a">Yes — completely free with no obligation whatsoever.</p>
+                            </div>
+                            <div class="faq-item">
+                                <div class="faq-q">Can I bring my team?</div>
+                                <p class="faq-a">Absolutely! We encourage team participation to ensure everyone's questions are answered.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== QUICK CONTACT ===== -->
+<section class="demo-sect-alt" style="background:var(--white);">
+    <div class="container">
+        <div class="row justify-content-center text-center">
+            <div class="col-12 mb-4 reveal">
+                <h5 style="font-weight:700;font-size:1.1rem;letter-spacing:-0.01em;">Have Questions Before Booking?</h5>
+                <p style="color:var(--text-secondary);font-size:0.9rem;">Reach out directly — we respond within a few hours.</p>
+            </div>
+            <div class="col-md-4 mb-3 reveal reveal-d1">
+                <i class="ti-email" style="font-size:2rem;color:var(--accent);display:block;margin-bottom:8px;"></i>
+                <div style="font-weight:600;font-size:0.9rem;">Email</div>
+                <div style="font-size:0.85rem;color:var(--text-secondary);">info@ailexity.com</div>
+            </div>
+            <div class="col-md-4 mb-3 reveal reveal-d2">
+                <i class="ti-mobile" style="font-size:2rem;color:var(--accent);display:block;margin-bottom:8px;"></i>
+                <div style="font-weight:600;font-size:0.9rem;">Phone</div>
+                <div style="font-size:0.85rem;color:var(--text-secondary);">+91 9270587627 &nbsp;/&nbsp; +91 8554956773</div>
+            </div>
+            <div class="col-md-4 mb-3 reveal reveal-d3">
+                <i class="ti-time" style="font-size:2rem;color:var(--accent);display:block;margin-bottom:8px;"></i>
+                <div style="font-weight:600;font-size:0.9rem;">Business Hours</div>
+                <div style="font-size:0.85rem;color:var(--text-secondary);">Mon – Sat: 9:00 AM – 6:00 PM</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="sf-prods" role="group" aria-label="Our products">
+            <a href="https://stovyo.com/" target="_blank" rel="noopener"><img loading="lazy" src="assets/imgs/press/stovyo.png" alt="" width="40" height="40"><span><b>Stovyo</b><small>India’s fine-tuned AI</small></span></a>
+            <a href="https://www.ailexity.in/retail" target="_blank" rel="noopener"><img loading="lazy" src="assets/imgs/press/ailexity-retail.png" alt="" width="40" height="40"><span><b>Ailexity Retail</b><small>Billing, stock and RET.ai</small></span></a>
+            <a href="https://www.ailexity.in/menu" target="_blank" rel="noopener"><img loading="lazy" src="assets/imgs/press/ailexity-menu.svg" alt="" width="40" height="40"><span><b>Ailexity Menu</b><small>QR menu for restaurants</small></span></a>
+            <a href="https://ailexitytedo.com/" target="_blank" rel="noopener"><img loading="lazy" src="assets/imgs/press/ailexitytedo.png" alt="" width="40" height="40"><span><b>AILexityTedo</b><small>The platform for tech people</small></span></a>
+        </div>
+        <div class="sf-cols">
+            <div class="sf-brand">
+                <img src="assets/imgs/ailexity logo white.png" alt="Ailexity" class="sf-logo" loading="lazy" decoding="async">
+                <p class="sf-tagline">An AI company from Pune. We research AI for India, build products people use every day, and deliver the solutions businesses run on.</p>
+                <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.ailexitytedo.app" target="_blank" rel="noopener" aria-label="Get AILexityTedo on Google Play"><svg width="24" height="26" viewBox="0 0 26 28" aria-hidden="true"><path d="M1.1 0.6 14.3 14 1.1 27.4C.7 27 .5 26.4.5 25.7V2.3C.5 1.6.7 1 1.1.6Z" fill="#00D7FE"/><path d="M18.7 18.4 14.3 14l4.4-4.4 5.3 3c1.5.9 1.5 2.3 0 3.2l-5.3 2.6Z" fill="#FFCE00"/><path d="M18.7 18.4 14.3 14 1.1 27.4c.5.5 1.3.6 2.2.1l15.4-9.1Z" fill="#FF3A44"/><path d="M18.7 9.6 3.3.5C2.4 0 1.6.1 1.1.6L14.3 14l4.4-4.4Z" fill="#00F076"/></svg><span><small>Get AILexityTedo on</small><b>Google Play</b></span></a>
+            </div>
+            <div>
+                <h6 class="sf-heading">Company</h6>
+                <ul class="sf-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="blogs.html">Blog</a></li>
+                    <li><a href="press.html">Press</a></li>
+                    <li><a href="book-demo.html">Book a demo</a></li>
+                </ul>
+            </div>
+            <div>
+                <h6 class="sf-heading">Solutions</h6>
+                <ul class="sf-links">
+                    <li><a href="website-pricing.html#ai">AI &amp; automation</a></li>
+                    <li><a href="website-pricing.html#software">POS, CRM &amp; ERP</a></li>
+                    <li><a href="website-pricing.html#software">Web &amp; mobile apps</a></li>
+                    <li><a href="index.html#research">Research &amp; innovation</a></li>
+                    <li><a href="website-pricing.html#pricing">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="sf-contact">
+                <h6 class="sf-heading">Contact</h6>
+                <a class="sf-mail" href="mailto:info@ailexity.com">info@ailexity.com</a>
+                <p><a href="tel:+919270587627">+91 92705 87627</a><a href="tel:+918554956773">+91 85549 56773</a></p>
+                <p>Joyville Hadapsar, Shewalewadi, Pune 412307</p>
+            </div>
+        </div>
+        <div class="sf-bottom">
+            <p>&copy; 2026 Ailexity Technology Pvt Ltd. All rights reserved.</p>
+            <p>In The World Of AI, Be A Human.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/vendors/jquery/jquery-3.4.1.min.js"></script>
+<script src="assets/vendors/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
+<script src="assets/vendors/isotope/isotope.pkgd.min.js"></script>
+<script src="assets/js/ailexity.js"></script>
+<script src="assets/js/ailexity-interactive.js"></script>
+<script src="assets/js/enterprise.js"></script>
+<script>
+(function(){
+    var nav=document.getElementById('mainNav');
+    window.addEventListener('scroll',function(){ nav.classList.toggle('scrolled',window.scrollY>60); });
+    var reveals=document.querySelectorAll('.reveal');
+    if('IntersectionObserver' in window){
+        var obs=new IntersectionObserver(function(entries){
+            entries.forEach(function(e){ if(e.isIntersecting){e.target.classList.add('in-view');obs.unobserve(e.target);} });
+        },{threshold:0.1});
+        reveals.forEach(function(el){obs.observe(el);});
+    } else { reveals.forEach(function(el){el.classList.add('in-view');}); }
+    // Set min date
+    var d=document.getElementById('demoDate');
+    if(d) d.setAttribute('min',new Date().toISOString().split('T')[0]);
+
+    // Form submission — silent AJAX, branded success state
+    var form=document.getElementById('demoForm');
+    if(form){
+        form.addEventListener('submit',function(e){
+            e.preventDefault();
+            var btn=form.querySelector('button[type="submit"]');
+            var origHTML=btn.innerHTML;
+            var errEl=document.getElementById('demoError');
+            errEl.style.display='none';
+            btn.innerHTML='<span class="btn-spinner"></span> Booking...';
+            btn.disabled=true;
+            fetch('https://api.web3forms.com/submit',{
+                method:'POST',
+                body:new FormData(form)
+            })
+            .then(function(r){return r.json();})
+            .then(function(data){
+                if(data.success){
+                    var name=(form.querySelector('[name="name"]').value||'').split(' ')[0]||'there';
+                    document.getElementById('successName').textContent=name;
+                    document.getElementById('demoFormWrap').style.display='none';
+                    var s=document.getElementById('demoSuccess');
+                    s.style.display='flex';
+                    s.scrollIntoView({behavior:'smooth',block:'center'});
+                } else {
+                    throw new Error('failed');
+                }
+            })
+            .catch(function(){
+                btn.innerHTML=origHTML;
+                btn.disabled=false;
+                errEl.style.display='flex';
+            });
+        });
+    }
+})();
+</script>
+</body>
+</html>

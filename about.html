@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Ailexity, a Pune AI company founded in July 2025 by Aditya Suryawanshi Patil, Aditya Pawade and Aalok Nikam, builds Stovyo, AILexityTedo and Ailexity Retail.">
+    <meta name="keywords" content="Ailexity, about Ailexity, AI company India, AI company Pune, AI research, Indian AI, Stovyo, founders">
+    <meta name="author" content="Ailexity">
+    <title>About Ailexity — AI-First Tech Company in Pune, India</title>
+    <link rel="canonical" href="https://ailexity.com/about.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Ailexity">
+    <meta property="og:title" content="About Ailexity — AI-First Tech Company in Pune, India">
+    <meta property="og:description" content="Ailexity, a Pune AI company founded in July 2025 by Aditya Suryawanshi Patil, Aditya Pawade and Aalok Nikam, builds Stovyo, AILexityTedo and Ailexity Retail.">
+    <meta property="og:url" content="https://ailexity.com/about.html">
+    <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
+    <link rel="stylesheet" href="assets/css/ailexity.css">
+    <link rel="stylesheet" href="assets/css/ailexity-theme.css">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <style>
+        /* ===== PAGE-SPECIFIC ===== */
+        .team-card-wrap {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .team-card-wrap:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: transparent;
+        }
+        /* founder photos (2026-12-04): one portrait shape (4:5, the photos' own) at every width, so no face is cut */
+        .team-card-img {
+            width: 100%; height: auto; aspect-ratio: 4 / 5;
+            object-fit: cover; object-position: center top;
+            display: block;
+            background: var(--light);
+            filter: grayscale(15%);
+            transition: var(--transition);
+        }
+        .team-card-wrap:hover .team-card-img { filter: grayscale(0%); }
+        .team-card-body {
+            padding: 1.5rem;
+            border-top: 1px solid var(--border);
+        }
+        .team-card-name {
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 4px;
+            letter-spacing: -0.01em;
+        }
+        .team-card-role {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+        .value-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 2rem;
+            text-align: center;
+            transition: var(--transition);
+            height: 100%;
+        }
+        .value-card:hover {
+            box-shadow: var(--shadow-lg);
+            transform: translateY(-4px);
+            border-color: transparent;
+        }
+        .value-icon {
+            width: 56px; height: 56px;
+            background: var(--accent-light);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            color: var(--accent);
+            margin: 0 auto 1.25rem;
+            transition: var(--transition);
+        }
+        .value-card:hover .value-icon { background: var(--accent); color: white; }
+        .tech-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: var(--light);
+            color: var(--text-secondary);
+            padding: 6px 14px;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            margin: 4px;
+            transition: var(--transition);
+        }
+        .tech-pill:hover { background: var(--dark); color: white; }
+        .stat-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            padding: 2rem;
+            text-align: center;
+            transition: var(--transition);
+        }
+        .stat-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); border-color: transparent; }
+        .stat-card-num {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--accent);
+            line-height: 1;
+            letter-spacing: -0.03em;
+        }
+        .stat-card-label { font-size: 0.88rem; color: var(--text-secondary); margin-top: 4px; }
+        .testimonial-card {
+            background: var(--dark);
+            color: white;
+            border-radius: var(--radius);
+            padding: 3rem;
+            position: relative;
+            overflow: hidden;
+        }
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: -10px; left: 2rem;
+            font-size: 8rem;
+            color: rgba(255,255,255,0.06);
+            font-family: Georgia, serif;
+            line-height: 1;
+        }
+        .testimonial-text {
+            font-size: 1.05rem;
+            line-height: 1.85;
+            color: rgba(255,255,255,0.85);
+            font-style: italic;
+            position: relative;
+            z-index: 1;
+        }
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 1.5rem;
+            position: relative;
+            z-index: 1;
+        }
+        .testimonial-avatar {
+            width: 46px; height: 46px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.1);
+            object-fit: cover;
+        }
+        .cta-dark {
+            background: var(--dark);
+            border-radius: var(--radius);
+            padding: 4rem 3rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .cta-dark::before {
+            content: '';
+            position: absolute;
+            top: -40%; right: -20%;
+            width: 400px; height: 400px;
+            background: radial-gradient(circle, rgba(255,110,66,0.15) 0%, transparent 60%);
+            border-radius: 50%;
+        }
+        .cta-dark-inner { position: relative; z-index: 1; }
+
+        /* ===== SECTION PADDING HELPER ===== */
+        .about-sect { padding: 5rem 0; }
+
+        @media (max-width: 991px) {
+            .about-sect { padding: 4rem 0; }
+        }
+        @media (max-width: 767px) {
+            .about-sect { padding: 3rem 0; }
+            .stat-card-num { font-size: 1.8rem; }
+            .stat-card { padding: 1.5rem; }
+            .testimonial-card { padding: 2rem 1.5rem; }
+            .testimonial-text { font-size: 0.95rem; }
+            .cta-dark { padding: 2.5rem 1.5rem; }
+            .value-card { padding: 1.5rem; }
+            .theme-card { padding: 1.25rem; }
+        }
+        @media (max-width: 575px) {
+            .about-sect { padding: 2.25rem 0; }
+            .stat-card-num { font-size: 1.5rem; }
+            .stat-card { padding: 1.25rem; }
+            .testimonial-card { padding: 1.5rem; }
+            .cta-dark { padding: 2rem 1.25rem; }
+            .team-card-wrap { max-width: 340px; margin-left: auto; margin-right: auto; }
+            .tech-pill { font-size: 0.78rem; padding: 5px 12px; }
+            .value-card { padding: 1.25rem; }
+            .theme-card { padding: 1rem; }
+        }
+    </style>
+<style>
+/* Get AILexityTedo on Google Play — teaser ticket + footer (2026-10-04) */
+.play-btn{display:inline-flex;align-items:center;gap:11px;padding:9px 18px 9px 13px;border-radius:12px;background:#000;border:1px solid rgba(255,255,255,.24);color:#fff !important;text-decoration:none !important;line-height:1;transition:transform .2s,border-color .2s,box-shadow .2s}
+.play-btn:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.5);box-shadow:0 12px 28px -12px rgba(255,110,66,.55)}
+.play-btn svg{flex-shrink:0}
+.play-btn small{display:block;font:500 9.5px/1 'Poppins',sans-serif;letter-spacing:.08em;text-transform:uppercase;opacity:.8;color:#fff}
+.play-btn b{display:block;font:600 17px/1.1 'Poppins',sans-serif;letter-spacing:-.01em;margin-top:3px;color:#fff}
+.sf-play-wrap{margin-top:18px}
+#tedo-teaser .tt-play{margin-top:14px;align-self:flex-start}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "url": "https://ailexity.com/about.html", "name": "About Ailexity", "mainEntity": {"@type": "Organization", "@id": "https://ailexity.com/#organization", "name": "Ailexity", "legalName": "Ailexity Technology Pvt Ltd", "alternateName": ["Ailexity Technology", "Ailexity Technology Pvt Ltd", "Ailexity Technology Pvt. Ltd."], "url": "https://ailexity.com", "logo": "https://ailexity.com/assets/imgs/ailexity-logo-512.png", "image": "https://ailexity.com/assets/imgs/og-ailexity.jpg", "description": "Ailexity is an AI company in Pune, India. It researches AI for India and builds AI products, including Stovyo, India's own grounded, fine-tuned AI; AILexityTedo, the platform for tech people; Ailexity Retail with RET.ai; and Ailexity Menu, alongside AI-powered software for businesses.", "slogan": "In The World Of AI, Be A Human.", "foundingDate": "2025-07", "founder": [{"@type": "Person", "name": "Aditya Suryawanshi Patil", "alternateName": "Aditya Suryawanshi", "url": "https://ailexitytedo.com/@adityasuryawanshi"}, {"@type": "Person", "name": "Aditya Pawade", "url": "https://ailexitytedo.com/@aditya_pawade"}, {"@type": "Person", "name": "Aalok Nikam", "url": "https://ailexitytedo.com/@aalok_nikam"}], "address": {"@type": "PostalAddress", "streetAddress": "Joyville Hadapsar, Shewalewadi", "addressLocality": "Pune", "addressRegion": "Maharashtra", "postalCode": "412307", "addressCountry": "IN"}, "email": "info@ailexity.com", "telephone": "+91-92705-87627", "owns": [{"@id": "https://stovyo.com/#stovyo"}, {"@id": "https://ailexitytedo.com/#product"}, {"@id": "https://ailexity.in/#product"}], "brand": [{"@type": "Brand", "name": "Stovyo", "slogan": "India's own grounded, fine-tuned AI", "url": "https://stovyo.com/"}, {"@type": "Brand", "name": "AILexityTedo", "url": "https://ailexitytedo.com/"}, {"@type": "Brand", "name": "Ailexity Retail", "url": "https://ailexity.in/"}], "subOrganization": {"@type": "Organization", "@id": "https://ailexitytedo.com/#organization", "name": "AILexityTedo", "url": "https://ailexitytedo.com/", "sameAs": ["https://www.linkedin.com/company/ailexitytedo/", "https://www.instagram.com/ailexitytedosocial/", "https://play.google.com/store/apps/details?id=com.ailexitytedo.app"]}, "sameAs": ["https://stovyo.com", "https://ailexitytedo.com", "https://www.linkedin.com/company/ailexity/", "https://www.instagram.com/ailexity.info/", "https://ailexitytedo.com/@ailexity"]}}</script>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+    <meta property="og:image" content="https://ailexity.com/assets/imgs/og-ailexity.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="About Ailexity — AI-First Tech Company in Pune, India">
+    <meta property="og:locale" content="en_IN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Ailexity — AI-First Tech Company in Pune, India">
+    <meta name="twitter:description" content="Ailexity, a Pune AI company founded in July 2025 by Aditya Suryawanshi Patil, Aditya Pawade and Aalok Nikam, builds Stovyo, AILexityTedo and Ailexity Retail.">
+    <meta name="twitter:image" content="https://ailexity.com/assets/imgs/og-ailexity.jpg">
+    <script type="application/ld+json" data-seo="2026-11-04">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://ailexity.com/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://ailexity.com/about.html"}]}]}</script>
+<style id="ax-products">/* Stovyo + "Our products" footer column (2026-11-28) */
+.nav-dd-icon.sky{background:rgba(14,116,144,.1);color:#0e7490}
+@media (min-width:992px){.sf-grid{grid-template-columns:1.7fr 1.15fr .9fr 1fr 1.4fr;gap:1.5rem 2rem}}
+@media (max-width:575px){.sf-grid>div.sf-products{grid-column:span 2}}
+</style>
+<style id="ax-about-flow">
+/* ===== About v2: compact sections, accordion and count-up stats ===== */
+.fl-section { padding: 3.25rem 0; }
+.fl-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); grid-template-areas: "tag sub" "h2 sub"; column-gap: 2.5rem; align-items: end; margin: 0 0 1.75rem; }
+.fl-head > .sec-tag { grid-area: tag; justify-self: start; margin-bottom: 0.75rem; }
+.fl-head > .sec-heading { grid-area: h2; margin: 0; font-size: clamp(1.75rem, 2.9vw, 2.4rem); line-height: 1.12; }
+.fl-head > .sec-sub { grid-area: sub; justify-self: end; max-width: 430px; margin: 0; }
+.fl-head--center { grid-template-columns: 1fr; grid-template-areas: "tag" "h2" "sub"; justify-items: center; text-align: center; }
+.fl-head--center > .sec-tag { justify-self: center; }
+.fl-head--center > .sec-sub { justify-self: center; max-width: 620px; }
+
+/* purpose: mission and vision side by side, values in one row */
+.fl-purpose { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-bottom: 1.25rem; }
+.fl-purpose-card { padding: 2rem; background: #fff; border: 1px solid var(--border); border-radius: 22px; }
+.fl-purpose-card .icon-box { margin-bottom: 1rem; }
+.fl-purpose-card h3 { margin: 0 0 0.5rem; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.01em; color: var(--dark); }
+.fl-purpose-card p { margin: 0; font-size: 0.98rem; line-height: 1.75; color: var(--text-secondary); }
+.fl-values { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--border); }
+.fl-values li { padding: 1.4rem 1.25rem 0 0; }
+.fl-values li + li { padding-left: 1.25rem; border-left: 1px solid var(--border); }
+.fl-values i { font-size: 1.2rem; color: var(--accent); }
+.fl-values strong { display: block; margin: 0.6rem 0 0.35rem; font-size: 0.98rem; color: var(--dark); }
+.fl-values span { display: block; font-size: 0.84rem; line-height: 1.6; color: var(--text-secondary); }
+
+/* why us: accordion, one open at a time (native details name group) */
+.fl-acc { border-top: 1px solid var(--border); }
+.fl-acc-item { border-bottom: 1px solid var(--border); }
+.fl-acc-item summary { display: flex; align-items: center; gap: 1rem; padding: 1.15rem 0; cursor: pointer; list-style: none; font-size: 1.02rem; font-weight: 700; color: var(--dark); transition: color 0.3s var(--ease); }
+.fl-acc-item summary::-webkit-details-marker { display: none; }
+.fl-acc-item summary:hover { color: var(--accent); }
+.fl-acc-item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+.fl-acc-title { flex: 1; }
+.fl-acc-item summary > i { font-size: 0.95rem; color: var(--text-muted); transition: transform 0.35s var(--ease), color 0.3s var(--ease); }
+.fl-acc-item[open] summary > i { transform: rotate(45deg); color: var(--accent); }
+.fl-acc-item p { margin: 0 0 1.2rem 3.2rem; font-size: 0.93rem; line-height: 1.7; color: var(--text-secondary); animation: flAccIn 0.4s var(--ease) both; }
+@keyframes flAccIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+
+/* team: shorter portraits */
+.team-card-img { aspect-ratio: 4 / 5; object-position: 50% 20%; }
+/* team on phones: swipeable row instead of three stacked photos */
+@media (max-width: 767.98px) {
+    .fl-team-row { flex-wrap: nowrap; justify-content: flex-start !important; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 0.4rem; }
+    .fl-team-row::-webkit-scrollbar { display: none; }
+    .fl-team-row > [class*="col-"] { flex: 0 0 78%; max-width: 78%; scroll-snap-align: start; }
+    .fl-team-row > [class*="col-"]:last-child { padding-right: 15px; }
+}
+
+/* tech stack: one tidy grid, no empty tile */
+.fl-stack { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.fl-stack li { display: flex; align-items: flex-start; gap: 0.9rem; padding: 1.2rem; background: #fff; border: 1px solid var(--border); border-radius: 18px; transition: transform 0.3s var(--ease), border-color 0.3s var(--ease), box-shadow 0.3s var(--ease); }
+.fl-stack li:hover { transform: translateY(-3px); border-color: rgba(15,15,15,0.2); box-shadow: var(--shadow-md); }
+.fl-stack i { flex: 0 0 40px; width: 40px; height: 40px; border-radius: 12px; background: var(--accent-light); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 1rem; }
+.fl-stack strong { display: block; margin-bottom: 2px; font-size: 0.95rem; color: var(--dark); }
+.fl-stack span { display: block; font-size: 0.8rem; line-height: 1.5; color: var(--text-muted); }
+
+/* stats: dark band with count-up numbers */
+.fl-stats-band { padding: 2.25rem 0; background: var(--dark); }
+.fl-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.fl-stats > div { padding: 0.25rem 0.5rem; text-align: center; border-left: 1px solid rgba(255,255,255,0.1); }
+.fl-stats > div:first-child { border-left: 0; }
+.fl-stats strong { display: block; font-size: 2.2rem; font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; color: #fff; font-variant-numeric: tabular-nums; }
+.fl-stats span { display: block; margin-top: 0.45rem; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.6); }
+.fl-stats small { display: block; margin-top: 2px; font-size: 0.76rem; color: rgba(255,255,255,0.4); }
+
+/* ---------- responsive ---------- */
+@media (max-width: 991px) {
+    .fl-values { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1rem; }
+    .fl-values li:nth-child(3) { padding-left: 0; border-left: 0; }
+    .fl-stack { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 767px) {
+    .fl-section { padding: 3rem 0; }
+    .fl-head { margin-bottom: 1.5rem; }
+    .fl-purpose { grid-template-columns: 1fr; }
+    .fl-purpose-card { padding: 1.4rem; }
+    .fl-values { grid-template-columns: 1fr; }
+    .fl-values li, .fl-values li + li { padding-left: 0; border-left: 0; padding-right: 0; }
+    .fl-acc-item p { margin-left: 0; }
+    .fl-stack { grid-template-columns: 1fr; }
+    .fl-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 1.5rem; }
+    .fl-stats > div:nth-child(3) { border-left: 0; }
+    .fl-stats strong { font-size: 1.8rem; }
+}
+@media (max-width: 767px) {
+    .fl-head { grid-template-columns: 1fr; grid-template-areas: "tag" "h2" "sub"; row-gap: 0.75rem; }
+    .fl-head > .sec-sub { justify-self: start; }
+    .fl-head--center > .sec-sub { justify-self: center; }
+}
+</style>
+<link rel="stylesheet" href="assets/css/ailexity-enterprise.css">
+</head>
+<body id="home">
+
+<!-- ===== MOBILE NAV OVERLAY ===== -->
+<div id="mobileNavOverlay" class="mob-nav-overlay" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+    <div class="mob-nav-header">
+        <a href="index.html"><img src="assets/imgs/ailexity logo.png" alt="Ailexity" class="mob-nav-logo"></a>
+        <button class="mob-nav-close" id="mobileNavClose" type="button" aria-label="Close menu">
+            <span class="mob-nav-close-bar"></span>
+            <span class="mob-nav-close-bar"></span>
+        </button>
+    </div>
+    <nav class="mob-nav-links" aria-label="Main menu">
+        <div class="mnav-group is-open">
+            <button type="button" class="mnav-top" aria-expanded="true" aria-controls="mnavProducts">Products<i class="ti-plus" aria-hidden="true"></i></button>
+            <div class="mnav-sub" id="mnavProducts"><div>
+                <a href="https://stovyo.com/" target="_blank" rel="noopener" class="mnav-prod"><img src="assets/imgs/press/stovyo.png" alt="" width="40" height="40"><span><b>Stovyo</b><small>India’s fine-tuned AI</small></span><em class="is-dev">In development</em></a>
+                <a href="https://www.ailexity.in/retail" class="mnav-prod"><img src="assets/imgs/press/ailexity-retail.png" alt="" width="40" height="40"><span><b>Ailexity Retail</b><small>Billing, stock and RET.ai</small></span><em>Live</em></a>
+                <a href="https://www.ailexity.in/menu" class="mnav-prod"><img src="assets/imgs/press/ailexity-menu.svg" alt="" width="40" height="40"><span><b>Ailexity Menu</b><small>QR menu for restaurants</small></span><em>Live</em></a>
+                <a href="https://ailexitytedo.com/" target="_blank" rel="noopener" class="mnav-prod"><img src="assets/imgs/press/ailexitytedo.png" alt="" width="40" height="40"><span><b>AILexityTedo</b><small>The platform for tech people</small></span><em>Live</em></a>
+            </div></div>
+        </div>
+        <div class="mnav-group">
+            <button type="button" class="mnav-top" aria-expanded="false" aria-controls="mnavServices">Solutions<i class="ti-plus" aria-hidden="true"></i></button>
+            <div class="mnav-sub" id="mnavServices"><div class="mnav-list">
+                <a href="website-pricing.html#ai">AI Assistants &amp; Agents</a>
+                <a href="website-pricing.html#ai">Custom AI &amp; Research</a>
+                <a href="website-pricing.html#software">POS &amp; Inventory</a>
+                <a href="website-pricing.html#software">Custom CRM</a>
+                <a href="website-pricing.html#software">ERP &amp; Enterprise</a>
+                <a href="website-pricing.html#software">Mobile &amp; Web Apps</a>
+                <a href="website-pricing.html#software">Custom Software</a>
+                <a href="website-pricing.html#web">Website Building</a>
+                <a href="website-pricing.html#cloud">Cloud, Security &amp; Support</a>
+                <a href="website-pricing.html#pricing">Pricing</a>
+                <a href="website-pricing.html" class="mnav-all">All solutions</a>
+            </div></div>
+        </div>
+        <a href="about.html" class="mob-nav-link mnav-top">About</a>
+        <a href="blogs.html" class="mob-nav-link mnav-top">Blog</a>
+        <a href="press.html" class="mob-nav-link mnav-top">Press</a>
+    </nav>
+    <div class="mnav-foot">
+        <a href="book-demo.html" class="ax-btn ax-btn--hot">Book a free demo <i class="ti-arrow-right" aria-hidden="true"></i></a>
+        <div class="mnav-direct"><a href="tel:+919270587627"><i class="ti-mobile" aria-hidden="true"></i>Call</a><a href="mailto:info@ailexity.com"><i class="ti-email" aria-hidden="true"></i>Email</a><a href="index.html#contact"><i class="ti-comment-alt" aria-hidden="true"></i>Message</a></div>
+    </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar custom-navbar navbar-expand-lg fixed-top" id="mainNav">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">
+            <img id="navbar-logo" src="assets/imgs/ailexity logo.png" alt="Ailexity">
+        </a>
+        <div class="nav-m">
+            <a class="nav-m-demo" href="book-demo.html">Book a demo</a>
+            <button class="nav-m-btn" type="button" data-nav-search aria-label="Search"><i class="ti-search" aria-hidden="true"></i></button>
+            <button class="nav-m-btn" type="button" id="mobileNavToggler" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNavOverlay"><span class="nav-burger" aria-hidden="true"><i></i><i></i><i></i></span></button>
+        </div>
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav nav-primary ml-auto">
+                <li class="nav-item nav-dropdown">
+                    <a class="nav-link nav-dropdown-toggle" href="website-pricing.html">Solutions <i class="ti-angle-down ddi"></i></a>
+                    <div class="nav-dropdown-menu nav-mega-menu">
+                        <div class="nav-mega-col">
+                            <div class="nav-mega-heading"><i class="ti-bolt"></i> AI-first solutions</div>
+                            <a href="website-pricing.html#ai" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-comments"></i></span><span class="nav-dd-title-sm">AI Assistants &amp; Agents</span></a>
+                            <a href="website-pricing.html#ai" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-light-bulb"></i></span><span class="nav-dd-title-sm">Custom AI &amp; Research</span></a>
+                            <a href="website-pricing.html#software" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-shopping-cart"></i></span><span class="nav-dd-title-sm">POS &amp; Inventory</span></a>
+                            <a href="website-pricing.html#software" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-user"></i></span><span class="nav-dd-title-sm">Custom CRM</span></a>
+                            <a href="website-pricing.html#software" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-server"></i></span><span class="nav-dd-title-sm">ERP &amp; Enterprise</span></a>
+                            <a href="website-pricing.html#software" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-mobile"></i></span><span class="nav-dd-title-sm">Mobile &amp; Web Apps</span></a>
+                            <a href="website-pricing.html#software" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-layers"></i></span><span class="nav-dd-title-sm">Custom Software</span></a>
+                            <a href="website-pricing.html#web" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-layout"></i></span><span class="nav-dd-title-sm">Website Building</span></a>
+                            <a href="website-pricing.html#cloud" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-shield"></i></span><span class="nav-dd-title-sm">Cloud, Security &amp; Support</span></a>
+                            <a href="website-pricing.html#pricing" class="nav-dd-item nav-dd-sm"><span class="nav-dd-icon-sm"><i class="ti-tag"></i></span><span class="nav-dd-title-sm">Pricing</span></a>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item nav-dropdown">
+                    <a class="nav-link nav-dropdown-toggle" href="index.html#products">Products <i class="ti-angle-down ddi"></i></a>
+                    <div class="nav-dropdown-menu">
+                        <a href="https://stovyo.com/" target="_blank" rel="noopener" class="nav-dd-item">
+                            <span class="nav-dd-icon sky"><i class="ti-cloud"></i></span>
+                            <span><span class="nav-dd-title">Stovyo</span><span class="nav-dd-desc">India's own fine-tuned AI</span></span>
+                        </a>
+                        <a href="https://www.ailexity.in/retail" class="nav-dd-item">
+                            <span class="nav-dd-icon"><i class="ti-shopping-cart"></i></span>
+                            <span><span class="nav-dd-title">Ailexity Retail</span><span class="nav-dd-desc">Billing &amp; inventory system — live</span></span>
+                        </a>
+                        <a href="https://www.ailexity.in/menu" class="nav-dd-item">
+                            <span class="nav-dd-icon"><i class="ti-menu-alt"></i></span>
+                            <span><span class="nav-dd-title">Ailexity Menu</span><span class="nav-dd-desc">Digital QR menu for restaurants — live</span></span>
+                        </a>
+                        <a href="https://ailexitytedo.com" target="_blank" class="nav-dd-item">
+                            <span class="nav-dd-icon indigo"><i class="ti-share"></i></span>
+                            <span><span class="nav-dd-title">AILexityTedo</span><span class="nav-dd-desc">Network for builders — live now</span></span>
+                        </a>
+                    </div>
+                </li>
+                <li class="nav-item active"><a class="nav-link" href="about.html" aria-current="page">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="blogs.html">Blog</a></li>
+                <li class="nav-item"><a class="nav-link" href="press.html">Press</a></li>
+            </ul>
+            <ul class="navbar-nav nav-utility">
+                <li class="nav-item"><button class="nav-icon-btn" id="navSearchBtn" type="button" aria-label="Search"><i class="ti-search"></i></button></li>
+                <li class="nav-item"><a class="nav-cta" href="book-demo.html">Book a demo <i class="ti-arrow-right" aria-hidden="true"></i></a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ===== SEARCH OVERLAY ===== -->
+<div class="nav-search-overlay" id="navSearchOverlay" aria-hidden="true">
+    <div class="nav-search-inner">
+        <div class="nav-search-field">
+            <i class="ti-search"></i>
+            <input type="text" id="navSearchInput" placeholder="Search Ailexity - products, services, pages..." autocomplete="off">
+            <button class="nav-search-close" id="navSearchClose" type="button" aria-label="Close search"><i class="ti-close"></i></button>
+        </div>
+        <div class="nav-search-results">
+            <div class="nav-search-hint">Quick links</div>
+            <a class="nav-search-link" href="https://stovyo.com/" target="_blank" rel="noopener"><i class="ti-cloud"></i> Stovyo - India's Fine-Tuned AI (in development)</a>
+            <a class="nav-search-link" href="https://www.ailexity.in/retail"><i class="ti-shopping-cart"></i> Ailexity Retail - Billing &amp; Inventory System</a>
+            <a class="nav-search-link" href="https://www.ailexity.in/menu"><i class="ti-menu-alt"></i> Ailexity Menu - Digital QR Menu for Restaurants</a>
+            <a class="nav-search-link" href="https://ailexitytedo.com" target="_blank"><i class="ti-share"></i> AILexityTedo - Network for Builders (live)</a>
+            <a class="nav-search-link" href="index.html#service"><i class="ti-settings"></i> Services &amp; Solutions</a>
+            <a class="nav-search-link" href="index.html#industries"><i class="ti-layout-grid2"></i> Industries We Serve</a>
+            <a class="nav-search-link" href="about.html"><i class="ti-user"></i> About Ailexity</a>
+            <a class="nav-search-link" href="blogs.html"><i class="ti-pencil-alt"></i> Insights &amp; Blog</a>
+            <a class="nav-search-link" href="website-pricing.html"><i class="ti-tag"></i> AI Solutions &amp; Pricing</a>
+            <a class="nav-search-link" href="index.html#research"><i class="ti-light-bulb"></i> Research &amp; Innovation</a>
+            <a class="nav-search-link" href="book-demo.html"><i class="ti-calendar"></i> Book a Demo</a>
+            <a class="nav-search-link" href="index.html#contact"><i class="ti-email"></i> Contact Us</a>
+            <div class="nav-search-empty" style="display:none;">No matches - try a different term.</div>
+        </div>
+    </div>
+</div>
+<!-- ===== PAGE HERO ===== -->
+<section class="page-hero">
+    <div class="page-hero-bg">
+        <div class="dots-grid"></div>
+        <div class="ph-orb ph-orb-1"></div>
+        <div class="ph-orb ph-orb-2"></div>
+    </div>
+    <div class="container page-hero-content">
+        <div class="page-hero-breadcrumb">
+            <a href="index.html">Home</a>
+            <span class="sep">/</span>
+            <span>About</span>
+        </div>
+        <span class="page-hero-tag">Our Story</span>
+        <h1 class="page-hero-title">An AI company,<br>built in India for India</h1>
+        <p class="page-hero-sub">Founded in Pune in July 2025, Ailexity researches AI for Indian languages and everyday businesses, and turns that research into products and solutions people use every day.</p>
+    </div>
+</section>
+
+<!-- ===== WHO WE ARE ===== -->
+<section class="section about-sect" style="background:var(--off-white);">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-lg-5 mb-5 mb-lg-0 reveal">
+                <span class="sec-tag">About Company</span>
+                <h2 class="sec-heading">Founded to build AI that India can use</h2>
+                <p class="sec-sub mb-4">Ailexity was founded in July 2025 by Aalok Nikam, Aditya Suryawanshi Patil, and Aditya Pawade to build AI that works for India: in its languages, on everyday devices, and for the shops, restaurants and teams that keep the country running.</p>
+                <p style="font-size:0.95rem;color:var(--text-secondary);line-height:1.8;">Ailexity builds AI products in India. Our products include <a href="https://stovyo.com/" target="_blank" rel="noopener" style="color:var(--dark);font-weight:600;">Stovyo, India's own grounded, fine-tuned AI</a> (stovyo.com); <a href="https://ailexitytedo.com/" target="_blank" rel="noopener" style="color:var(--dark);font-weight:600;">AILexityTedo</a>, the platform for tech people, and <a href="https://ailexity.in/" target="_blank" rel="noopener" style="color:var(--dark);font-weight:600;">Ailexity Retail</a>.</p>
+                <p style="font-size:0.95rem;color:var(--text-secondary);line-height:1.8;">Alongside our own products, we deliver AI-powered solutions for businesses, from apps and websites to POS, CRM, ERP and cloud. What we learn on every project goes back into our research, and what our research finds comes back into your system.</p>
+                <div class="mt-4 d-flex gap-3 flex-wrap">
+                    <a href="index.html#products" class="btn-dark-pill">See Our Products</a>
+                    <a href="website-pricing.html" class="btn-ghost-pill">Solutions &amp; Pricing</a>
+                </div>
+            </div>
+            <div class="col-lg-6 offset-lg-1 reveal reveal-d2">
+                <div style="border-radius:var(--radius);overflow:hidden;background:var(--light);">
+                    <img src="assets/imgs/ax/net-team.webp" alt="Two people working through a problem on a laptop" style="width:100%;display:block;border-radius:var(--radius);" loading="lazy" decoding="async">
+                </div>
+                <div style="background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);padding:1.25rem;margin-top:1rem;display:flex;align-items:center;gap:14px;">
+                    <span class="live-dot live-dot-green"></span>
+                    <span style="font-size:0.88rem;font-weight:600;color:var(--dark);">Founded July 2025 in Pune &mdash; researching and building AI for India</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== PURPOSE ===== -->
+<section class="about-sect fl-section" style="background:var(--white);">
+    <div class="container">
+        <div class="fl-head fl-head--center reveal">
+            <span class="sec-tag">Our Purpose</span>
+            <h2 class="sec-heading">Mission, Vision &amp; Values</h2>
+        </div>
+        <div class="fl-purpose">
+            <article class="fl-purpose-card fl-tilt reveal reveal-d1">
+                <span class="icon-box"><i class="ti-target"></i></span>
+                <h3>Our Mission</h3>
+                <p>To make AI useful for every Indian business and builder: in the languages they speak, on the devices they already own, and at a cost they can carry.</p>
+            </article>
+            <article class="fl-purpose-card fl-tilt reveal reveal-d2">
+                <span class="icon-box"><i class="ti-eye"></i></span>
+                <h3>Our Vision</h3>
+                <p>An India that builds its own AI, not only uses it. Grounded, trustworthy technology, researched and made here, that helps businesses grow and lets people do more.</p>
+            </article>
+        </div>
+        <ul class="fl-values reveal">
+            <li><i class="ti-light-bulb"></i><strong>Research first</strong><span>We test new ideas in our own products before we bring them to yours.</span></li>
+            <li><i class="ti-heart"></i><strong>Grounded and honest</strong><span>Our AI shows where its answers come from, and we say what is live and what is still in development.</span></li>
+            <li><i class="ti-crown"></i><strong>Made for India</strong><span>Indian languages, everyday devices and the way Indian businesses actually work.</span></li>
+            <li><i class="ti-world"></i><strong>Built together</strong><span>Clear scopes, weekly updates, and a result our clients own.</span></li>
+        </ul>
+    </div>
+</section>
+
+<!-- ===== WHY CHOOSE US ===== -->
+<section class="about-sect fl-section" style="background:var(--off-white);">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-4 mb-4 mb-lg-0 reveal">
+                <span class="sec-tag">Why Ailexity</span>
+                <h2 class="sec-heading">What Sets Us Apart</h2>
+                <p class="sec-sub">Six reasons businesses choose Ailexity as their AI and technology partner.</p>
+            </div>
+            <div class="col-lg-7 offset-lg-1 reveal reveal-d2">
+                <div class="fl-acc">
+                    <details class="fl-acc-item" name="why-ailexity" open>
+                        <summary><span class="num-badge">01</span><span class="fl-acc-title">Our AI is already in use</span><i class="ti-plus"></i></summary>
+                        <p>RET.ai answers shop owners from their own bills, Ask Tedo helps builders on AILexityTedo, and a first version of Stovyo Chat is open to try. We bring AI we have shipped to your project.</p>
+                    </details>
+                    <details class="fl-acc-item" name="why-ailexity">
+                        <summary><span class="num-badge">02</span><span class="fl-acc-title">Research behind every build</span><i class="ti-plus"></i></summary>
+                        <p>Fine-tuning, grounding and on-device AI from our Stovyo research go into the systems we build for clients, and what we learn from clients goes back into research.</p>
+                    </details>
+                    <details class="fl-acc-item" name="why-ailexity">
+                        <summary><span class="num-badge">03</span><span class="fl-acc-title">Made for India</span><i class="ti-plus"></i></summary>
+                        <p>English, Hindi and Hinglish, UPI and GST-ready billing, invoices on WhatsApp: built around how Indian businesses actually work.</p>
+                    </details>
+                    <details class="fl-acc-item" name="why-ailexity">
+                        <summary><span class="num-badge">04</span><span class="fl-acc-title">Your data, your choice</span><i class="ti-plus"></i></summary>
+                        <p>AI can run on a cloud model or on a model on your own PC, so sensitive numbers can stay on your own machine.</p>
+                    </details>
+                    <details class="fl-acc-item" name="why-ailexity">
+                        <summary><span class="num-badge">05</span><span class="fl-acc-title">Many solutions, one team</span><i class="ti-plus"></i></summary>
+                        <p>AI, apps, websites, POS, CRM, ERP and cloud from one team, so every piece works with the rest, with support that continues after launch.</p>
+                    </details>
+                    <details class="fl-acc-item" name="why-ailexity">
+                        <summary><span class="num-badge">06</span><span class="fl-acc-title">Clear, fixed pricing</span><i class="ti-plus"></i></summary>
+                        <p>Published prices for our products, and a scope document with a fixed quote before custom work begins. <a href="website-pricing.html#pricing" style="color:var(--dark);font-weight:600;">See pricing</a></p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TEAM ===== -->
+<section class="about-sect fl-section" style="background:var(--white);">
+    <div class="container">
+        <div class="fl-head fl-head--center reveal">
+            <span class="sec-tag">Our Team</span>
+            <h2 class="sec-heading">Meet the Founders</h2>
+            <p class="sec-sub">Our philosophy is simple: hire great people and give them the resources to do their best work.</p>
+        </div>
+        <div class="row justify-content-center fl-team-row">
+            <div class="col-lg-4 col-md-6 mb-4 reveal reveal-d1">
+                <div class="team-card-wrap">
+                    <img src="assets/imgs/founder-aalok.jpeg" class="team-card-img" alt="Aalok Nikam" width="1072" height="1134" loading="lazy" decoding="async">
+                    <div class="team-card-body">
+                        <div class="team-card-name">Aalok Nikam</div>
+                        <div class="team-card-role">Co-Founder</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4 reveal reveal-d2">
+                <div class="team-card-wrap">
+                    <img src="assets/imgs/ax/founder-suryawanshi.webp" class="team-card-img" alt="Aditya Suryawanshi Patil" width="960" height="1200" loading="lazy" decoding="async">
+                    <div class="team-card-body">
+                        <div class="team-card-name">Aditya Suryawanshi Patil</div>
+                        <div class="team-card-role">Co-Founder</div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6 mb-4 reveal reveal-d3">
+                <div class="team-card-wrap">
+                    <img src="assets/imgs/ax/founder-pawade.webp" class="team-card-img" alt="Aditya Pawade" width="960" height="1200" loading="lazy" decoding="async">
+                    <div class="team-card-body">
+                        <div class="team-card-name">Aditya Pawade</div>
+                        <div class="team-card-role">Co-Founder</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== TECHNOLOGIES ===== -->
+<section class="about-sect fl-section" style="background:var(--off-white);">
+    <div class="container">
+        <div class="fl-head fl-head--center reveal">
+            <span class="sec-tag">Tech Stack</span>
+            <h2 class="sec-heading">Our AI and engineering stack</h2>
+        </div>
+        <ul class="fl-stack reveal">
+            <li><i class="ti-control-shuffle"></i><div><strong>AI &amp; ML</strong><span>Mistral, OpenAI, Gemini, LangChain</span></div></li>
+            <li><i class="ti-light-bulb"></i><div><strong>AI research</strong><span>Fine-tuning, grounding in live sources, local and on-device models</span></div></li>
+            <li><i class="ti-layout"></i><div><strong>Frontend</strong><span>React, Next.js, Vue.js, Tailwind</span></div></li>
+            <li><i class="ti-server"></i><div><strong>Backend</strong><span>Node.js, Python, Django, FastAPI</span></div></li>
+            <li><i class="ti-mobile"></i><div><strong>Mobile</strong><span>React Native, Flutter, Swift, Kotlin</span></div></li>
+            <li><i class="ti-cloud"></i><div><strong>Cloud &amp; DevOps</strong><span>AWS, Azure, GCP, Docker, CI/CD</span></div></li>
+            <li><i class="ti-harddrives"></i><div><strong>Database</strong><span>MongoDB, PostgreSQL, Firebase, Redis</span></div></li>
+            <li><i class="ti-paint-bucket"></i><div><strong>Design</strong><span>Figma, Adobe XD, Photoshop, Blender</span></div></li>
+        </ul>
+    </div>
+</section>
+
+<!-- ===== STATS ===== -->
+<section class="fl-section fl-stats-band">
+    <div class="container">
+        <div class="fl-stats reveal">
+            <div><strong data-count="4">4</strong><span>In-house products</span><small>Three of them live</small></div>
+            <div><strong data-count="10" data-suffix="+">10+</strong><span>Projects delivered</span><small>Across multiple industries</small></div>
+            <div><strong data-count="3">3</strong><span>Languages our AI speaks</span><small>English, Hindi, Hinglish</small></div>
+            <div><strong>2025</strong><span>Founded in Pune</span><small>Researched and made in India</small></div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== FOOTER (incl. contact CTA) ===== -->
+<footer class="site-footer" id="contact">
+    <div class="container">
+        <div class="sf-cta reveal">
+            <div>
+                <span class="sec-tag" style="background:rgba(255,110,66,0.12);color:var(--accent);">Contact Us</span>
+                <h3 class="sf-cta-heading">Let's Build Something Together</h3>
+                <p class="sf-cta-sub">Have a project in mind? We'd love to hear from you.</p>
+            </div>
+            <button type="button" class="btn-accent-pill" onclick="openContactModal()">Send Us a Message <i class="ti-arrow-right"></i></button>
+        </div>
+        <div class="sf-prods" role="group" aria-label="Our products">
+            <a href="https://stovyo.com/" target="_blank" rel="noopener"><img loading="lazy" src="assets/imgs/press/stovyo.png" alt="" width="40" height="40"><span><b>Stovyo</b><small>India’s fine-tuned AI</small></span></a>
+            <a href="https://www.ailexity.in/retail" target="_blank" rel="noopener"><img loading="lazy" src="assets/imgs/press/ailexity-retail.png" alt="" width="40" height="40"><span><b>Ailexity Retail</b><small>Billing, stock and RET.ai</small></span></a>
+            <a href="https://www.ailexity.in/menu" target="_blank" rel="noopener"><img loading="lazy" src="assets/imgs/press/ailexity-menu.svg" alt="" width="40" height="40"><span><b>Ailexity Menu</b><small>QR menu for restaurants</small></span></a>
+            <a href="https://ailexitytedo.com/" target="_blank" rel="noopener"><img loading="lazy" src="assets/imgs/press/ailexitytedo.png" alt="" width="40" height="40"><span><b>AILexityTedo</b><small>The platform for tech people</small></span></a>
+        </div>
+        <div class="sf-cols">
+            <div class="sf-brand">
+                <img src="assets/imgs/ailexity logo white.png" alt="Ailexity" class="sf-logo" loading="lazy" decoding="async">
+                <p class="sf-tagline">An AI company from Pune. We research AI for India, build products people use every day, and deliver the solutions businesses run on.</p>
+                <a class="play-btn" href="https://play.google.com/store/apps/details?id=com.ailexitytedo.app" target="_blank" rel="noopener" aria-label="Get AILexityTedo on Google Play"><svg width="24" height="26" viewBox="0 0 26 28" aria-hidden="true"><path d="M1.1 0.6 14.3 14 1.1 27.4C.7 27 .5 26.4.5 25.7V2.3C.5 1.6.7 1 1.1.6Z" fill="#00D7FE"/><path d="M18.7 18.4 14.3 14l4.4-4.4 5.3 3c1.5.9 1.5 2.3 0 3.2l-5.3 2.6Z" fill="#FFCE00"/><path d="M18.7 18.4 14.3 14 1.1 27.4c.5.5 1.3.6 2.2.1l15.4-9.1Z" fill="#FF3A44"/><path d="M18.7 9.6 3.3.5C2.4 0 1.6.1 1.1.6L14.3 14l4.4-4.4Z" fill="#00F076"/></svg><span><small>Get AILexityTedo on</small><b>Google Play</b></span></a>
+            </div>
+            <div>
+                <h6 class="sf-heading">Company</h6>
+                <ul class="sf-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About us</a></li>
+                    <li><a href="blogs.html">Blog</a></li>
+                    <li><a href="press.html">Press</a></li>
+                    <li><a href="book-demo.html">Book a demo</a></li>
+                </ul>
+            </div>
+            <div>
+                <h6 class="sf-heading">Solutions</h6>
+                <ul class="sf-links">
+                    <li><a href="website-pricing.html#ai">AI &amp; automation</a></li>
+                    <li><a href="website-pricing.html#software">POS, CRM &amp; ERP</a></li>
+                    <li><a href="website-pricing.html#software">Web &amp; mobile apps</a></li>
+                    <li><a href="index.html#research">Research &amp; innovation</a></li>
+                    <li><a href="website-pricing.html#pricing">Pricing</a></li>
+                </ul>
+            </div>
+            <div class="sf-contact">
+                <h6 class="sf-heading">Contact</h6>
+                <a class="sf-mail" href="mailto:info@ailexity.com">info@ailexity.com</a>
+                <p><a href="tel:+919270587627">+91 92705 87627</a><a href="tel:+918554956773">+91 85549 56773</a></p>
+                <p>Joyville Hadapsar, Shewalewadi, Pune 412307</p>
+            </div>
+        </div>
+        <div class="sf-bottom">
+            <p>&copy; 2026 Ailexity Technology Pvt Ltd. All rights reserved.</p>
+            <p>In The World Of AI, Be A Human.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="assets/vendors/jquery/jquery-3.4.1.min.js"></script>
+<script src="assets/vendors/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
+<script src="assets/vendors/isotope/isotope.pkgd.min.js"></script>
+<script src="assets/js/ailexity.js"></script>
+<script src="assets/js/ailexity-interactive.js"></script>
+<script src="assets/js/enterprise.js"></script>
+<script src="assets/js/flow-interactions.js"></script>
+<script>
+(function(){
+    var nav=document.getElementById('mainNav');
+    window.addEventListener('scroll',function(){ nav.classList.toggle('scrolled',window.scrollY>60); });
+    var reveals=document.querySelectorAll('.reveal');
+    if('IntersectionObserver' in window){
+        var obs=new IntersectionObserver(function(entries){
+            entries.forEach(function(e){ if(e.isIntersecting){e.target.classList.add('in-view');obs.unobserve(e.target);} });
+        },{threshold:0.1,rootMargin:'0px 0px -30px 0px'});
+        reveals.forEach(function(el){obs.observe(el);});
+    } else { reveals.forEach(function(el){el.classList.add('in-view');}); }
+})();
+</script>
+<!-- ===== CONTACT MODAL ===== -->
+<div class="c-modal-overlay" id="contactModal" onclick="closeContactModalOnOverlay(event)">
+    <div class="c-modal-card">
+        <button class="c-modal-close" onclick="closeContactModal()" aria-label="Close">&times;</button>
+        <div id="cModalSuccess" class="c-modal-success" style="display:none;">
+            <div class="success-ring"><i class="ti-check"></i></div>
+            <h3>Message Sent!</h3>
+            <p>We'll get back to you within 24 hours.</p>
+            <button class="btn-contact-modal" onclick="closeContactModal()" style="margin-top:1.25rem;">Done</button>
+        </div>
+        <div id="cModalForm">
+            <h3 class="c-modal-title">Send Us a Message</h3>
+            <p class="c-modal-sub">We typically respond within 24 hours.</p>
+            <form id="contactModalForm">
+                <input type="hidden" name="access_key" value="261ec8bf-07dc-4292-802b-68f5535e9bf8">
+                <div class="row">
+                    <div class="col-sm-6"><input type="text" class="c-input" name="name" placeholder="Your Name" required></div>
+                    <div class="col-sm-6"><input type="email" class="c-input" name="email" placeholder="Email Address" required></div>
+                    <div class="col-sm-6"><input type="text" class="c-input" name="subject" placeholder="Subject"></div>
+                    <div class="col-sm-6"><input type="number" class="c-input" name="phone" placeholder="Phone Number"></div>
+                    <div class="col-12"><textarea name="message" class="c-input c-textarea" placeholder="Tell us about your project..."></textarea></div>
+                </div>
+                <div id="cModalErr" class="form-inline-error" style="display:none;"><i class="ti-alert"></i>&nbsp; Something went wrong — please try again.</div>
+                <button type="submit" class="btn-send" id="cModalBtn" style="width:100%;justify-content:center;margin-top:0.25rem;">
+                    Send Message <i class="ti-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+<script>
+function openContactModal() {
+    var m = document.getElementById('contactModal');
+    if (m) { m.classList.add('open'); document.body.style.overflow = 'hidden'; }
+}
+function closeContactModal() {
+    var m = document.getElementById('contactModal');
+    if (m) { m.classList.remove('open'); document.body.style.overflow = ''; }
+}
+function closeContactModalOnOverlay(e) {
+    if (e.target.id === 'contactModal') closeContactModal();
+}
+(function() {
+    var form = document.getElementById('contactModalForm');
+    if (!form) return;
+    var btn = document.getElementById('cModalBtn');
+    var errEl = document.getElementById('cModalErr');
+    var origHTML = btn ? btn.innerHTML : '';
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        if (errEl) errEl.style.display = 'none';
+        if (btn) { btn.innerHTML = '<span class="btn-spinner"></span>&nbsp;Sending...'; btn.disabled = true; }
+        fetch('https://api.web3forms.com/submit', { method: 'POST', body: new FormData(form) })
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+            if (data.success) {
+                document.getElementById('cModalForm').style.display = 'none';
+                document.getElementById('cModalSuccess').style.display = 'flex';
+            } else { throw new Error('failed'); }
+        })
+        .catch(function() {
+            if (btn) { btn.innerHTML = origHTML; btn.disabled = false; }
+            if (errEl) errEl.style.display = 'flex';
+        });
+    });
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && document.getElementById('contactModal').classList.contains('open')) closeContactModal();
+    });
+})();
+</script>
+</body>
+</html>
